@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Ellrod, Nebulonium, Inc. (dba HACKERverse®) |
 | Date | October 1, 2026 |
-| License | CC BY 4.0 |
+| License | Apache License 2.0 |
 | Maps to | NIST SP 800-207A |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -54,7 +54,7 @@ Mapped tests may produce Proof records, ProofStamp™ timestamps, ProofBundle™
 
 ## 7. Ownership and License
 
-NIST SP 800-207A is external work. This mapping is independently authored and Licensed under the Greater Good Commercial License 1.0 (see LICENSE.md); text CC BY 4.0 under its Part S. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+NIST SP 800-207A is external work. This mapping is independently authored and Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ## 8. Versioning
 
@@ -62,4 +62,4 @@ This mapping is versioned independently of NIST SP 800-207A. Material upstream c
 
 ---
 
-*Proof Protocol · proofprotocol.io · CC BY 4.0*
+*Proof Protocol · proofprotocol.io · Apache License 2.0*
