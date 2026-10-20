@@ -1,7 +1,7 @@
 # Acknowledgements
 
 Work: PP-SPEC-046: Proof of Efficacy Mapping to NIST SP 800-207A Cloud-Native Zero Trust
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 [ACKNOWLEDGED]
 None
